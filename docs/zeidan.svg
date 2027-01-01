@@ -1,0 +1,25 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1120" height="254" viewBox="0 0 1120 254" role="img" aria-labelledby="title">
+<title id="title">Zeidan • Car Rental Management System</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".25"><stop stop-color="#11151b"/><stop offset="1" stop-color="#202329"/></linearGradient>
+<linearGradient id="metal" x2="1" y2=".12"><stop stop-color="#b38749"/><stop offset=".52" stop-color="#ffe8ae"/><stop offset="1" stop-color="#deb472"/></linearGradient>
+<pattern id="stripe" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V15" stroke="#ffe8ae" stroke-width="1"/></pattern>
+<g id="wheel" fill="#171b21" stroke="#edcb8e"><circle r="32" stroke-width="2"/><circle r="22" stroke-width="1.4"/><circle r="5"/><path d="M0 -22L4 -4L21 -7L5 2L13 18L0 5L-13 18L-5 2L-21 -7L-4 -4Z" stroke-width="1.3"/></g>
+</defs>
+<rect width="1120" height="254" rx="14" fill="url(#night)"/>
+<path d="M875 0H1120V254H725Z" fill="url(#stripe)" opacity=".11"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M44 51H90" stroke="#ecc789" stroke-width="3"/>
+<text x="105" y="58" fill="#ecc789" font-weight="700" font-size="20" letter-spacing="6">ZEIDAN</text>
+<text x="42" y="126" fill="#fffcf6" font-weight="700" font-size="51" letter-spacing="-1.3">Car Rental</text>
+<text x="42" y="184" fill="#fffcf6" font-weight="700" font-size="51" letter-spacing="-1.3">Management System</text>
+<text x="45" y="223" font-size="16" fill="#ddcbaa" letter-spacing="2.2">JAVAFX   ·   MYSQL   ·   OPENCV</text>
+</g>
+<g fill="none" stroke="url(#metal)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M601 178L607 157L630 141Q649 132 708 121Q783 71 840 71Q881 67 925 88L993 117L1047 124L1061 134L1056 159L1064 172L1056 184L1026 188C1034 122 944 119 949 190L741 190C746 123 657 121 662 188L610 187Z"/>
+<path d="M732 120Q783 83 842 81L852 117ZM866 82Q896 80 962 116L868 117Z"/>
+<path d="M633 143L674 140L657 152L615 158M1018 132L1058 136L1051 145L1032 142ZM742 134L967 125L921 140L765 154M750 179L938 175M753 124Q739 147 757 177M864 125L860 172M890 133H905M816 136H831" stroke-width="1.65"/>
+</g>
+<use xlink:href="#wheel" x="701" y="181"/><use xlink:href="#wheel" x="987" y="181"/>
+<path d="M580 214H1082" stroke="#c8a770" opacity=".45"/>
+</svg>
